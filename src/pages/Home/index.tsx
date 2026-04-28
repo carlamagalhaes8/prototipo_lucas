@@ -20,7 +20,7 @@ const styles = StyleSheet.create({
     fontWeight: 'bold',
     color: '#000', 
     },
-    titparagraphle: {
+    paragraph: {
     fontSize: 16,
     fontWeight: 'bold',
     color: '#000', 
